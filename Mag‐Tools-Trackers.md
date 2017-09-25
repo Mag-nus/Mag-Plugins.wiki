@@ -9,7 +9,7 @@
   * Tries to use a full mana stone first.
   * If no mana stones are found, uses the smallest mana charge in inventory.
 
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/ManaTracker.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Images/ManaTracker.png]]
    
    
 ## Combat tracker
@@ -25,14 +25,14 @@
 * Successful debuffs are not tracked.
 * Debuff cast failures/resists will register as a failed attack vs your target.
 
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/CombatTracker.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Images/CombatTracker.png]]
    
    
 ## Inventory Item Tracker
 * Displays Hourly Net Profit in MMD's, based off salvage and pea collection.
 * Tracks the burn or collection rate for items including: Spellcomps, Healkits, Mana stones, Dark Isle Trophies, MMD's and more. 
 
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/InvTracker.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Images/InvTracker.png]]
    
    
 # Corpse Tracker
