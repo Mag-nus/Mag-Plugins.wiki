@@ -6,7 +6,7 @@ Mag-Suit Builder is a standalone program.
 Just download Mag-SuitBuilder.exe from the [releases page](https://github.com/Mag-nus/Mag-Plugins/releases).
    
    
-## Usage Instructions:
+## Basic Usage Instructions:
 * Install the latest Mag-Tools (1.0.8.22) or newer.
 * In Mag-Tools:
   * go to Misc->Options, and enable [Inventory Logger Enabled]
