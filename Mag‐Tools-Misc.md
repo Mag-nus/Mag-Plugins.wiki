@@ -22,7 +22,7 @@
 * The first char of the line is a + or -, which lets you know if the item would be looted under the current loot profile in vtank.
 * Then (rule name), is the rule name. This only works if you're using vtank classic looter.
 
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/ItemInfoOnIdent.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Images/ItemInfoOnIdent.png]]
    
    
 ## Vendor Auto Buy/Sell on Open Trade
