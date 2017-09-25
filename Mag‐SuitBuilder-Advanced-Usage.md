@@ -11,19 +11,19 @@
    
    
 ## Click Load Inventory on the top left. You can use check boxes to filter the inventory and can also click on the spell table below for additional filtering
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/SpellFiltering.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/Images/SpellFiltering.png]]
    
    
 ## Right click a character to bring up an equipment upgrades option
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/EquipmentUpgradesAccess.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/Images/EquipmentUpgradesAccess.png]]
    
    
 ## Shows you what upgrades you can do given the equipment you have access to
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/EquipmentUpgrades.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/Images/EquipmentUpgrades.png]]
    
    
 ## Uncheck the Tree and Filters boxes on the top left for a item only view
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/ItemOnlyView.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/Images/ItemOnlyView.png]]
    
    
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/help.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-SuitBuilder/Images/help.png]]
