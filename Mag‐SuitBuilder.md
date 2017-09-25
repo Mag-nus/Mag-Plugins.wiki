@@ -15,3 +15,7 @@ Just download Mag-SuitBuilder.exe from the [releases page](https://github.com/Ma
   * Step 1. Click [Load Inventory].
   * Step 1. Setup filters
   * Step 2. Click [Calculate Possibilities]
+   
+   
+
+[DecalDev.com Forum Thread](http://forums.decaldev.com/phpBB2/viewtopic.php?f=18&t=8899)
