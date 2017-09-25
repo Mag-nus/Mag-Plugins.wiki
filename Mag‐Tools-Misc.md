@@ -13,8 +13,8 @@
   * An item that can go into side packs 3 through 5 would have a keep number of 345.
   * Do not use requirements that are red.
 * Equipped items will not be auto packed.
-* [My Mage.autopack.utl](My Mage.autopack.utl)
-* [[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Samples/My Melee.autopack.utl]]
+* [My Mage.autopack.utl](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/My%20Mage.autopack.utl)
+* [My Melee.autopack.utl](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/My%20Melee.autopack.utl)
    
    
 ## Item Info on Ident
@@ -37,11 +37,11 @@
   * Keep # items are purchased before Keep items.
   * Do not use requirements that are red.
 * Equip-able items will not be sold, but can be purchased.
-* [[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Samples/Aun Amanaualuan the Elder Shaman.utl]]
-* [[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Samples/Master Celdiseth the Archmage.utl]]
-* [[Master Celdiseth the Archmage (More Tapers).utl]] remove the (More Tapers) from the name to use.
-* [[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Samples/Tunlok Weapons Master.utl]]
-* [[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Samples/Ellimar Jorning the Healer.utl]]
+* [Aun Amanaualuan the Elder Shaman.utl](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/Aun%20Amanaualuan%20the%20Elder%20Shaman.utl)
+* [Master Celdiseth the Archmage.utl](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/Master%20Celdiseth%20the%20Archmage.utl)
+* [Master Celdiseth the Archmage (More Tapers).utl](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/Master%20Celdiseth%20the%20Archmage%20(More%20Tapers).utl) remove the (More Tapers) from the file name to use.
+* [Tunlok Weapons Master.utl](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/Tunlok%20Weapons%20Master.utl)
+* [Ellimar Jorning the Healer.utl](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/Ellimar%20Jorning%20the%20Healer.utl)
    
    
 ## Auto Add To Trade
@@ -54,9 +54,9 @@
 * No equipped items will be added.
 * Items are added at a rate of 10 per second.
 * If you do not want to auto-add inscribed items, add a rule to your profile: String Value Match, Acts on: Inscription, String Value Pattern: ^$
-* [[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Samples/I Hold Steel.utl]]
+* [I Hold Steel.utl](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/I%20Hold%20Steel.utl)
   * With the above sample, any time you open a trade with a player named "I Hold Steel", you will automatically add all your full bags of salvaged steel to the list.
-* [[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Samples/I Hold Unimbued Weapons.utl]]
+* [I Hold Unimbued Weapons.utl](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/I%20Hold%20Unimbued%20Weapons.utl)
   * The above sample is for a mule that takes all unimbued weapons. We check that material >= 1 to see if its loot generated, and has 0 total tinks.
   * Because these rules have a red requirement, you may need to re-initiate the trade with the mule after a few seconds so the game has time to identify all of the weapons in your inventory.
    
@@ -109,7 +109,7 @@
   * Automatically adds Aged Legenary Keys to Burning Sands Keyring. Will not function within a distance of 10 from any Chest.
 * Auto Key Deringer
   * Automatically removes Aged Legenary Keys from Burning Sands Keyring to make sure you have at least 1 key available for a meta. Will not function outside a distance of 10 from any Chest.
-  * [[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Samples/DekeyAndPull v2.met]]
+  * [DekeyAndPull v2.met](https://raw.githubusercontent.com/Mag-nus/Mag-Plugins/master/docs/Mag-Tools/Samples/DekeyAndPull%20v2.met)
    
    
 ## Misc.Options
