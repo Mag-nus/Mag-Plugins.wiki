@@ -9,4 +9,4 @@
 * Misc->Options->Inventory Logger Enabled.
 * Tools->Inventory lets you search inventory using regex strings
 
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Inventory.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Images/Inventory.png]]
