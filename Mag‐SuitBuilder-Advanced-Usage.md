@@ -10,19 +10,19 @@
 * I built this tool under the assumption that you will be able to fill missing epics, etc.. via jewelry and under clothing, but that you have a limited set of armor to chose from.
    
    
-### Click Load Inventory on the top left. You can use check boxes to filter the inventory and can also click on the spell table below for additional filtering
+## Click Load Inventory on the top left. You can use check boxes to filter the inventory and can also click on the spell table below for additional filtering
 SpellFiltering.png
    
    
-### Right click a character to bring up an equipment upgrades option
+## Right click a character to bring up an equipment upgrades option
 EquipmentUpgradesAccess.png
    
    
-### Shows you what upgrades you can do given the equipment you have access to
+## Shows you what upgrades you can do given the equipment you have access to
 EquipmentUpgrades.png
    
    
-### Uncheck the Tree and Filters boxes on the top left for a item only view
+## Uncheck the Tree and Filters boxes on the top left for a item only view
 ItemOnlyView.png
    
    
