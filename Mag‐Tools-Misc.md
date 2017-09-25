@@ -135,7 +135,7 @@
   * For fine tuning manually edit the My Documents\Decal Plugins\Mag-Tools\Mag-Tools.xmlon login.
 * NoFocusFPSManager. The AC client will run at 10 fps when it doesn't have focus (you're alt tabbed). Setting a value other than 10 allows you to control what FPS the client runs at when in this state. Recommended value of 20.
 
-[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/FramelessAC.png]]
+[[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Images/FramelessAC.png]]
    
    
 ## Misc.Tools
