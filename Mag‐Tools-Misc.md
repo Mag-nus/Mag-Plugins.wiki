@@ -3,7 +3,7 @@
 * Uses Virindi Tank Classic Looter profiles.
 * Stacks items as it packs.
 * Profile must be in "My Documents\Decal Plugins\Mag-Tools\" and named <CharacterName>.autopack.utl
-* Type "/me autopack" to start the sort and pack process.
+* Type "/mt autopack" to start the sort and pack process.
 * Cntrl+P hotkey to start if you're using Virindi Hotkey System.
 * Check out the sample profiles attached.
 * Classic Looter profile limitations:
