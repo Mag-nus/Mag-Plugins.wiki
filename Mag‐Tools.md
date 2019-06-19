@@ -1,9 +1,8 @@
 ## Requirements:
 * Decal 2.9.7.2 or higher
-* Virindi Tank v.0.3.1.70 or higher and enabled in Decal
+* Virindi Tank enabled in Decal
 * Virindi Item Tool enabled in Decal
 * Virindi View Service enabled in Decal
-* Virindi Plugins updated 8/29/2011 or newer.
    
    
 ## Installation Instructions:
