@@ -46,3 +46,22 @@
 - Sets the default login character on first connection to current logged in char
 /mf dlc clear
 - Clears the default login character
+   
+   
+## Default Login Character By Index
+/mf dlcbi set [value]
+- Sets the default login character by index
+/mf dlcbi clear
+- Clears the default login character by index
+   
+   
+## Server Default Login Character By Index
+/mf sdlcbi set [value]
+- Sets the default login character by index for this server only
+/mf sdlcbi clear
+- Clears the default login character by index for this server only
+   
+   
+## Character Selection Screen Frame Rate Limiter
+/mf cssmfps [value]
+- Character Selection Screen Maximum FPS cannot be less than 10. Set to zero to disable.
