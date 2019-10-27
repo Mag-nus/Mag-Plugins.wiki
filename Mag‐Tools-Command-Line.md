@@ -1,4 +1,8 @@
 /mt logoff and /mt logout (same function) logs out via command  
+/mt quit  
+/mt exit  
+/mt client minimize
+  
 /mt send [enter,pause,space]  
 /mt send cntrl+[C]  
 /mt send [f4,f12]  
@@ -6,12 +10,16 @@
 /mt click [ok,yes,no]  
 /mt click [X] [Y]  
 /mt get xy (gets the current cursor x y coordinates)  
+  
 /mt face [degrees]  
 /mt [s]jump[w,z,x,c] [milliseconds] (s - shift, w - forward key)  
+  
 /mt fellow create [name]  
 /mt fellow [open,close,disband,quit]  
 /mt fellow recruit [name]  
+  
 /mt cast[p] [#,name] [on [target]]  
+  
 /mt select[p] [item]  
 /mt use[p] [item] [on [target]]  
 /mt use [closestnpc,closestvendor,closestportal]  
@@ -20,14 +28,23 @@
 /mt give[p] [item] to [target]  
 /mt loot[p] [item]  
 /mt drop[p] [item]  
+  
 /mt trade add[p] [item]  
 /mt trade [accept,decline,reset,end]  
+  
 /mt vendor addbuy[p] [item] [count]  
 /mt vendor addsell[p] [item]  
 /mt vendor [buy,clearbuy,sell,clearsell]  
+  
+/ mt equip[p] [item]  
+/ mt dequip[p] [item]  
+  
 /mt combatstate [magic,melee,missile,peace]  
+  
 /mt autopack  
+  
 /mt dumpspells (writes to c:\mt spelldump.txt)  
+  
 /mt opt list  
 /mt opt get [option]  
 /mt opt set [option] [value]  
