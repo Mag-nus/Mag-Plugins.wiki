@@ -1,6 +1,6 @@
 /mt logoff and /mt logout (same function) logs out via command  
 /mt quit  
-/mt exit  
+/mt exit (same as /mt quit)  
 /mt client minimize
   
 /mt send [enter,pause,space]  
