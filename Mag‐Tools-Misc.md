@@ -22,6 +22,12 @@
 * The first char of the line is a + or -, which lets you know if the item would be looted under the current loot profile in vtank.
 * Then (rule name), is the rule name. This only works if you're using vtank classic looter.
 
+When the ItemInfoOnIdent.ShowBuffedValues option is checked, weapons include special values surrounded by (), for example: (61.9/30 11.0/8.0)
+* Melee Weapon: (CalcedBuffedTinkedDoT/BuffedMaxDamage BuffedAttackBonus/BuffedMeleeDefenseBonus)
+* Missile Weapon: (CalcedBuffedMissileDamage BuffedAttackBonus/BuffedMeleeDefenseBonus)
+* Caster: (BuffedElementalDamageVersusMonsters BuffedMeleeDefenseBonus/BuffedManaCBonus)
+* [Source Code](https://github.com/Mag-nus/Mag-Plugins/blob/abe20bd8475d716b9ef1b2109f23207cdcdc2a5e/Mag-Tools/ItemInfo/ItemInfo.cs#L116)
+
 [[https://github.com/Mag-nus/Mag-Plugins/blob/master/docs/Mag-Tools/Images/ItemInfoOnIdent.png]]
    
    
