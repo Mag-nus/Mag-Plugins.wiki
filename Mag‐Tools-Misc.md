@@ -2,7 +2,7 @@
 * Used to automatically sort and pack all your inventory.
 * Uses Virindi Tank Classic Looter profiles.
 * Stacks items as it packs.
-* Profile must be in "My Documents\Decal Plugins\Mag-Tools\" and named <CharacterName>.autopack.utl
+* Profile must be in "My Documents\Decal Plugins\Mag-Tools\" and named `<CharacterName>`.autopack.utl
 * Type "/mt autopack" to start the sort and pack process.
 * Cntrl+P hotkey to start if you're using Virindi Hotkey System.
 * Check out the sample profiles attached.
