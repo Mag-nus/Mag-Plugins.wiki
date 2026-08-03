@@ -13,6 +13,7 @@
   
 /mt face [degrees]  
 /mt [s]jump[w,z,x,c] [milliseconds] (s - shift, w - forward key)  
+/mt movement [movement_key] [milliseconds_to_hold_key]
   
 /mt fellow create [name]  
 /mt fellow [open,close,disband,quit]  
