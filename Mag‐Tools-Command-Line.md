@@ -6,6 +6,7 @@
 /mt send [enter,pause,space]  
 /mt send cntrl+[C]  
 /mt send [f4,f12]  
+/mt send [del]  
 /mt send msg [keys to press]  
 /mt click [ok,yes,no]  
 /mt click [X] [Y]  
@@ -41,6 +42,8 @@
 / mt dequip[p] [item]  
   
 /mt combatstate [magic,melee,missile,peace]  
+
+/mt attack_melee [closest]
   
 /mt autopack  
   
